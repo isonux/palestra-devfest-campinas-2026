@@ -1,4 +1,4 @@
-```markdown
+
 # Otimizando a Performance do PostgreSQL no GCP: Insights, Extensões e Logs
 
 Material de apoio da palestra apresentada no **DevFest Campinas 2026**.  
@@ -122,6 +122,5 @@ LIMIT 5;
 * **LinkedIn:** [https://www.linkedin.com/in/emerson-dos-santos-queiroz-95595761/](https://www.linkedin.com/in/emerson-dos-santos-queiroz-95595761/)
 * **GitHub:** [https://github.com/isonux/](https://github.com/isonux/)
 
-```
 
 ```
