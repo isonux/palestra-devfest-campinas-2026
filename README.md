@@ -96,7 +96,7 @@ LIMIT 5;
 ### Cloud SQL Query Insights & SQLcommenter
 
 * [Monitor query performance with Query Insights](https://cloud.google.com/sql/docs/postgres/using-query-insights)
-* [Improve database observability with SQLcommenter](https://www.google.com/search?q=https://cloud.google.com/blog/products/databases/improve-database-observability-with-sqlcommenter)
+* [Improve database observability with SQLcommenter](https://cloud.google.com/blog/products/databases/improve-database-observability-with-sqlcommenter)
 
 ### Flags, Extensões e Exportação de Logs (pgBadger)
 
@@ -109,9 +109,9 @@ LIMIT 5;
 
 * [Diagnose issues (Cloud SQL for PostgreSQL)](https://cloud.google.com/sql/docs/postgres/diagnose-issues)
 * [Optimize high CPU usage in instances](https://docs.cloud.google.com/sql/docs/postgres/optimize-cpu-usage)
-* [Optimize high memory usage](https://www.google.com/search?q=https://cloud.google.com/sql/docs/postgres/optimize-memory-usage)
-* [General best practices for Cloud SQL for PostgreSQL](https://www.google.com/search?q=https://cloud.google.com/sql/docs/postgres/best-practices/general)
-* [Operational guidelines for Cloud SQL for PostgreSQL](https://www.google.com/search?q=https://cloud.google.com/sql/docs/postgres/best-practices/operational-guidelines)
+* [Optimize high memory usage](https://docs.cloud.google.com/sql/docs/postgres/optimize-high-memory-usage?hl=pt-br)
+* [General best practices for Cloud SQL for PostgreSQL](https://cloud.google.com/sql/docs/postgres/best-practices/general)
+* [Operational guidelines for Cloud SQL for PostgreSQL](https://cloud.google.com/sql/docs/postgres/best-practices/operational-guidelines)
 * [Manage database connections](https://cloud.google.com/sql/docs/postgres/manage-connections)
 
 ---
