@@ -88,7 +88,6 @@ LIMIT 5;
 ### Visão Geral e Pontos Cegos
 
 * [A definitive guide to the Database Observability with Cloud SQL](https://cloud.google.com/blog/products/databases/guide-to-the-database-observability-with-cloud-sql)
-* [Database observability for developers: introducing Cloud SQL Insights](https://cloud.google.com/blog/products/databases/mysql-database-performance-monitoring)
 * [Designing System insights – a simplified DB system monitoring](https://cloud.google.com/blog/products/databases/designing-system-insights-a-simplified-db-system-monitoring)
 * [Use system insights to improve system performance](https://docs.cloud.google.com/sql/docs/postgres/use-system-insights)
 * [New query insights capabilities for Cloud SQL Enterprise Plus](https://cloud.google.com/blog/products/databases/new-query-insights-capabilities-for-cloud-sql-enterprise-plus)
@@ -96,7 +95,7 @@ LIMIT 5;
 ### Cloud SQL Query Insights & SQLcommenter
 
 * [Monitor query performance with Query Insights](https://cloud.google.com/sql/docs/postgres/using-query-insights)
-* [Improve database observability with SQLcommenter](https://cloud.google.com/blog/products/databases/improve-database-observability-with-sqlcommenter)
+* [Enable Query Tagging SQLCommenter](https://cloud.google.com/blog/topics/developers-practitioners/enable-query-tagging-sqlcommenter-understand-application-impact-database-performance)
 
 ### Flags, Extensões e Exportação de Logs (pgBadger)
 
@@ -110,8 +109,7 @@ LIMIT 5;
 * [Diagnose issues (Cloud SQL for PostgreSQL)](https://cloud.google.com/sql/docs/postgres/diagnose-issues)
 * [Optimize high CPU usage in instances](https://docs.cloud.google.com/sql/docs/postgres/optimize-cpu-usage)
 * [Optimize high memory usage](https://docs.cloud.google.com/sql/docs/postgres/optimize-high-memory-usage?hl=pt-br)
-* [General best practices for Cloud SQL for PostgreSQL](https://cloud.google.com/sql/docs/postgres/best-practices/general)
-* [Operational guidelines for Cloud SQL for PostgreSQL](https://cloud.google.com/sql/docs/postgres/best-practices/operational-guidelines)
+* [General best practices for Cloud SQL for PostgreSQL](https://docs.cloud.google.com/sql/docs/postgres/best-practices?hl=pt-br)
 * [Manage database connections](https://cloud.google.com/sql/docs/postgres/manage-connections)
 
 ---
